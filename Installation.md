@@ -36,8 +36,8 @@ Follow these steps to set up the project on your local machine:
 
 6. **Run the Application**
     ```bash
-    npm run start:dev
+    npm run dev
     ```
 
-Your application should now be running at `http://localhost:3000`.
+Your application should now be running at `http://localhost:8080`.
 
